@@ -1,0 +1,22 @@
+export const secretNames = [
+  { real: 'BAN NANA',            alias: 'Thomas Hobbes' },
+  { real: 'TAING CHHONGLANG',    alias: 'Immanuel Kant' },
+  { real: 'SEAM THIDA',          alias: 'Jeremy Bentham' },
+  { real: 'PISETH VECHRA',       alias: 'Milton Friedman' },
+  { real: 'TRODETH PANHABUNN',   alias: 'Jean-Jacques Rousseau' },
+  { real: 'KY CHUTEMONTEY',      alias: 'John Maynard Keynes' },
+  { real: 'SATH SOKUNTHERAYUK',  alias: 'Confucius' },
+  { real: 'HENG SOKPHALKUN',     alias: 'John Stuart Mill' },
+  { real: 'MEAK SOMOLIKA',       alias: 'Karl Marx' },
+  { real: 'SOVANN RATHA',        alias: 'David Ricardo' },
+  { real: 'NUON SONISA',         alias: 'John Locke' },
+  { real: 'ROTH RAKSMEY',        alias: 'Aristotle' },
+  { real: 'KHENG KOLAIRLYNA',    alias: 'Adam Smith' },
+  { real: 'NARAK ELYZA',         alias: 'Amartya Sen' },
+  { real: 'PHENG SOPAL',         alias: 'Socrates' },
+  { real: 'TANG PO NORINVADHNA', alias: 'Karl Popper' },
+  { real: 'METH CHANN VIBOL',    alias: 'Plato' },
+  { real: 'YOUNG VIRYA',         alias: 'Friedrich Hayek' },
+  { real: 'KHOY MORNGDYZA',      alias: 'Thomas Piketty' },
+  { real: 'SOK PICHLIZA',        alias: 'Irving Fisher' }
+];
